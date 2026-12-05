@@ -19,7 +19,7 @@ This repository contains my academic **SQL laboratory assignments** completed du
 | :--- | :--- |
 | **Degree Program** | B.S. in Computer Science (2nd Year, 1st Semester) |
 | **Course** | `[CCC211-18/CCLL211-18]` — `[Information Management / Database Systems]` |
-| **Duration** | Week 1 – Week 17 |
+| **Duration** | Week 2 – Week 17 |
 | **DBMS Used** | IBM Db2 |
 | **Institution** | `[New Era University]` |
 | **Author** | `[Asher Sapurna]` (`[@ashxr21]`) |
