@@ -34,4 +34,20 @@ ORDER BY
       lastName ASC;
 
 
+--SQL Script 4: Write a query to show the workdept, employee's full name (lastName, first 
+--name), and salary of those earning between 50,000 and 60,000. Ensure the results are 
+--organized first by workdept and then by last name. Use VARCHAR_FORMAT for the salary.
+
+SELECT 
+      workDept AS 'Work Department', 
+      lastName || ',' || firstName AS 'Employee Name', 
+      VARCHAR_FORMAT(salary,'999,999.99') AS "Salary"
+FROM 
+      emp
+WHERE 
+    salary BETWEEN 50000 AND 60000
+ORDER BY 
+    workDept ASC, lastName ASC;
+
+
 
