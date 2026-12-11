@@ -31,11 +31,11 @@ This repository contains my academic **SQL laboratory assignments** completed du
 ```text
 ├── SAMPLE_DB/
 │   └── sample_db.sql
-├── Week-02/
+├── Week_02/
 │   └── lab_assignment2.sql
-├── Week-03/
+├── Week_03/
 │   └── lab03_dml_crud.sql
 ├── ...
-├── Week-17/
+├── Week_17/
 │   └── lab17_final_project.sql
 └── README.md
