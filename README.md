@@ -29,8 +29,10 @@ This repository contains my academic **SQL laboratory assignments** completed du
 ##  Repository Structure
 
 ```text
+├── SAMPLE_DB/
+│   └── sample_db.sql
 ├── Week-02/
-│   └── lab02_ddl_basics.sql
+│   └── lab_assignment2.sql
 ├── Week-03/
 │   └── lab03_dml_crud.sql
 ├── ...
