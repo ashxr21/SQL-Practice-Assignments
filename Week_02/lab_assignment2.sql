@@ -49,5 +49,24 @@ WHERE
 ORDER BY 
     workDept ASC, lastName ASC;
 
+--SQL Script 5: Write a SQL query to list workdept, employee number, full name (formatted as 
+--'First Name Last Name'), and current salary. Additionally, calculate and display the projected 
+--salary after a 5% increase, labeled as 'Projected Salary'. Include only employees earning 
+--between 40,000 and 50,000, and sort the output by last name in ascending order. Use 
+--VARCHAR_FORMAT for the salary and projected salary.
+
+SELECT
+      workDept AS 'Work Department',
+      empNo AS 'Employee Number',
+      firstName || ',' || lastName AS 'Full Name',
+      VARCHAR_FORMAT(salary,'999,999.99') AS 'Current Salary'
+      VARCHAR_FORMAT(salary * 1.05, '999,999.99') AS 'Projected Salary'
+FROM 
+      emp
+WHERE
+      salary BETWEEN 40000 AND 50000
+ORDER BY
+      lastName ASC;
+
 
 
