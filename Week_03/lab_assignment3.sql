@@ -13,3 +13,14 @@ FROM
 WHERE 
       midInit IS NULL;
 
+--SQL Script 2:  List  lastname, first name and birthdate sorted by last name.  Concatenate last 
+--name with comma-space and first name, respectively.  Use alias name "Name" as the column 
+--name of the concatenated names. 
+
+SELECT 
+      lastName || ',' || firstNme AS 'Name',
+      birthDate AS 'Birth Date'
+FROM 
+      emp
+ORDER BY 
+      lastName ASC;
