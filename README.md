@@ -34,7 +34,7 @@ This repository contains my academic **SQL laboratory assignments** completed du
 ├── Week_02/
 │   └── lab_assignment2.sql
 ├── Week_03/
-│   └── lab03_dml_crud.sql
+│   └── lab_assignment3.sql
 ├── ...
 ├── Week_17/
 │   └── lab17_final_project.sql
