@@ -25,4 +25,18 @@ FROM
 ORDER BY 
       lastName ASC;
 
+--SQL Script 3: Display employee number, last name, first name, hire date of all employees 
+--which were hired between 1990 and 2000.  Sort results  by hiredate 
+
+SELECT
+      empNo 'Employee Number',
+      lastName AS 'Last Name',
+      firstNme AS 'First Name',
+      hireDate AS 'Hire Date',
+FROM 
+      emp
+WHERE 
+      hireDate BETWEEN '1990-01-01' AND '2000-12-31'
+ORDER BY 
+      hireDate DESC;
 
