@@ -56,5 +56,22 @@ ORDER BY
       workDept,
       lastName;      
 
+--SQL Script 5: Display work dept, employee number,  name( concatenated by last name, first 
+--name), salary, salary with 10% increase.  Label the salary with 10% increase as "New Salary".  
+--Only salaries ranging from 35000 and 40000 are entitled for the increase. Sort according to 
+--workdept and lastname. 
 
-
+SELECT 
+      workDept AS 'Work Department',
+      empNo AS 'Employee Number',
+      lastName || ',' || firstNme AS 'Name',
+      VARCHAR_FORMAT(salary, '$999,999.99') AS 'Salary',
+      VARCHAR_FORMAT(salary * 0.10, '$999,999.99') AS 'New Salary'
+FROM
+      emp
+WHERE 
+      salary BETWEEN 35000 AND 40000
+ORDER BY 
+      workDept,
+      lastName ASC;
+      
