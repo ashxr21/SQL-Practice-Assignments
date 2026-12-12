@@ -40,3 +40,21 @@ WHERE
 ORDER BY 
       hireDate DESC;
 
+--SQL Script 4: Display work dept, last name, first name, salary sorted by work dept and last 
+--name filtered with salary ranging from 30,000 and 50,000.  
+
+SELECT 
+      workDept AS 'Work Department',
+      lastName AS 'Last Name',
+      firstNme AS 'First Name',
+      VARCHAR_FORMAT(salary, '$999,999.99') AS 'Salary'
+FROM
+      emp
+WHERE 
+      salary BETWEEN 30000 AND 50000
+ORDER BY 
+      workDept,
+      lastName;      
+
+
+
