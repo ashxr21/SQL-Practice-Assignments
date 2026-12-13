@@ -9,3 +9,12 @@ SELECT payterm, COUNT(custno) AS 'Total Count'
 FROM customer
 WHERE address LIKE '% CA %'
 GROUP BY payterm;
+
+--SQL SCRIPT 2: How many current male and female does the company have? 
+SELECT 
+      gender, 
+      COUNT(male) AS "Total"
+FROM 
+      personnel
+GROUP BY
+      gender;
