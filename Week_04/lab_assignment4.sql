@@ -18,3 +18,16 @@ FROM
       personnel
 GROUP BY
       gender;
+
+--SQL SCRIPT 3: Which transaction has the biggest number of total quantities delivered?  Refer 
+--to the SALESDETAIL table.  Sort from the highest to the lowest quantity.  
+
+SELECT
+      transNo AS 'Transaction Number',
+      SUM(quantity) AS 'Total Quantities'
+FROM 
+      receiptDetail
+GROUP BY
+      transNo
+ORDER BY
+      SUM(quantity) DESC;
