@@ -37,8 +37,9 @@ ORDER BY
 --be grouped by year with the highest amount first on that year. 
 
 SELECT 
-      YEAR(payDate) "Year", 
-      transNo "Transaction Number", SUM(amount) "Total Payment"
+      YEAR(payDate) AS 'Year', 
+      transNo AS 'Transaction Number',
+      SUM(amount) AS 'Total Payment'
 FROM 
       payment
 GROUP BY 
