@@ -31,3 +31,21 @@ GROUP BY
       transNo
 ORDER BY
       SUM(quantity) DESC;
+
+--SQL SCRIPT 4: Generate the total payment made per transaction each year.  Exclude a total 
+--amount less than 1,000 dollars. List year, transaction number, total Payment. The listing should 
+--be grouped by year with the highest amount first on that year. 
+
+SELECT 
+      YEAR(payDate) "Year", 
+      transNo "Transaction Number", SUM(amount) "Total Payment"
+FROM 
+      payment
+GROUP BY 
+      YEAR(payDate), transNo
+HAVING 
+      SUM(amount) >= 1000
+ORDER BY 
+      YEAR(payDate), SUM(amount) DESC;
+
+
