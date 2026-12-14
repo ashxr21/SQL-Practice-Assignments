@@ -5,7 +5,8 @@
 
 SELECT * FROM CUSTOMER;
 
-SELECT payterm, COUNT(custno) AS 'Total Count'
+SELECT payterm AS 'Payment Terms',
+       COUNT(custno) AS 'Total Count'
 FROM customer
 WHERE address LIKE '% CA %'
 GROUP BY payterm;
