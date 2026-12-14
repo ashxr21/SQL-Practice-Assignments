@@ -50,3 +50,14 @@ ORDER BY
       YEAR(payDate), SUM(amount) DESC;
 
 
+--SQL SCRIPT 5: Which product code has multiple changes in prices in PRICEHIST table?  
+
+SELECT 
+      prodCode AS 'Product Code', 
+      COUNT(unitPrice) "Number of changes in price"
+FROM 
+      priceHist
+GROUP BY 
+      prodCode
+HAVING 
+      COUNT(unitPrice) > 1;
