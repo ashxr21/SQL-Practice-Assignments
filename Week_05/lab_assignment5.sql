@@ -4,3 +4,23 @@
 --and quantity from the hope database.  Sort according to transaction number and product 
 --code. Use LEFT JOIN in your solution. 
 
+SELECT  
+        S.transNo AS "Transaction Number", 
+        S.salesDate AS "Sales Date", 
+        PR.prodCode AS "Product Code", 
+        PR.description AS "Description", 
+        PR.unit AS "Unit", 
+        SD.quantity AS "Quantity" 
+FROM 
+      sales S  
+LEFT JOIN 
+      salesdetail SD 
+ON 
+      S.transNo = SD.transNo 
+LEFT JOIN 
+      product PR  
+ON 
+      SD.prodCode = PR.prodCode 
+ORDER BY  
+      S.transNo ASC,  
+      PR.prodCode ASC; 
