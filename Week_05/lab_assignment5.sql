@@ -28,3 +28,18 @@ ORDER BY
 --SQL SCRIPT 2: Display the employee number, last name, first name, job description, 
 --and effectivity date from the job history of the employee. Sort last name and effectivity 
 --date (last date first). Use LEFT JOIN. 
+
+SELECT  
+E.empno AS "Employee Number", 
+E.lastname AS "Last Name", 
+E.firstname AS "First Name", 
+J.jobDesc AS "Job Description", 
+JH.effDate AS "Effectivity Date" 
+FROM employee E 
+LEFT JOIN jobHistory JH 
+ON E.empno = JH.empno 
+LEFT JOIN job J 
+ON JH.jobCode = J.jobCode 
+ORDER BY  
+E.lastname ASC, 
+JH.effDate DESC; 
