@@ -30,16 +30,21 @@ ORDER BY
 --date (last date first). Use LEFT JOIN. 
 
 SELECT  
-E.empno AS "Employee Number", 
-E.lastname AS "Last Name", 
-E.firstname AS "First Name", 
-J.jobDesc AS "Job Description", 
-JH.effDate AS "Effectivity Date" 
-FROM employee E 
-LEFT JOIN jobHistory JH 
-ON E.empno = JH.empno 
-LEFT JOIN job J 
-ON JH.jobCode = J.jobCode 
+        E.empno AS "Employee Number", 
+        E.lastname AS "Last Name", 
+        E.firstname AS "First Name", 
+        J.jobDesc AS "Job Description", 
+        JH.effDate AS "Effectivity Date" 
+FROM 
+        employee E 
+LEFT JOIN 
+        jobHistory JH 
+ON 
+        E.empno = JH.empno 
+LEFT JOIN 
+        job J 
+ON 
+        JH.jobCode = J.jobCode 
 ORDER BY  
-E.lastname ASC, 
-JH.effDate DESC; 
+        E.lastname ASC, 
+        JH.effDate DESC; 
