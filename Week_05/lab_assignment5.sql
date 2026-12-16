@@ -24,3 +24,7 @@ ON
 ORDER BY  
       S.transNo ASC,  
       PR.prodCode ASC; 
+
+--SQL SCRIPT 2: Display the employee number, last name, first name, job description, 
+--and effectivity date from the job history of the employee. Sort last name and effectivity 
+--date (last date first). Use LEFT JOIN. 
