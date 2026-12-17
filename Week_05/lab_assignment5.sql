@@ -69,3 +69,8 @@ GROUP BY
         PR.unit 
 ORDER BY 
         "Total Quantity Sold" DESC;
+
+--SQL SCRIPT 4:  Generate the detailed payments made by customers for specific 
+--transactions.  Display customer number, customer name, payment date, official receipt 
+--no, transaction number and payment amount. Sort according  to the customer name. 
+--Use LEFT JOIN.
