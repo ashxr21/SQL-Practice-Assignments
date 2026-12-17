@@ -48,3 +48,7 @@ ON
 ORDER BY  
         E.lastname ASC, 
         JH.effDate DESC; 
+
+--SQL SCRIPT 3: Show total quantity sold from product table.  Display product code, 
+--description, unit, quantity. Use RIGHT JOIN.  Sort according to the most product sold.
+
