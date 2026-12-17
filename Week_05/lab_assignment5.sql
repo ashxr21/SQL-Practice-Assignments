@@ -74,3 +74,23 @@ ORDER BY
 --transactions.  Display customer number, customer name, payment date, official receipt 
 --no, transaction number and payment amount. Sort according  to the customer name. 
 --Use LEFT JOIN.
+
+SELECT  
+        C.custno AS "Customer Number", 
+        C.custname AS "Customer Name", 
+        P.payDate AS "Payment Date", 
+        P.orNo AS "Official Receipt No", 
+        S.transNo AS "Transaction Number", 
+        VARCHAR_FORMAT(P.amount, '$999,999.99') AS "Payment Amount" 
+FROM 
+        customer C 
+LEFT JOIN 
+        sales S 
+ON 
+        C.custno = S.custNo 
+LEFT JOIN 
+        payment P 
+ON 
+        S.transNo = P.transNo 
+ORDER BY 
+        C.custname ASC; 
