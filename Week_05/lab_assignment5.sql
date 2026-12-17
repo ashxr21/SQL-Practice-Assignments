@@ -52,3 +52,20 @@ ORDER BY
 --SQL SCRIPT 3: Show total quantity sold from product table.  Display product code, 
 --description, unit, quantity. Use RIGHT JOIN.  Sort according to the most product sold.
 
+SELECT  
+        PR.prodCode AS "Product Code", 
+        PR.description AS "Decription", 
+        PR.unit AS "Unit", 
+        SUM(SD.quantity) AS "Total Quantity Sold" 
+FROM 
+        salesDetail SD 
+RIGHT JOIN 
+        product PR  
+ON 
+        SD.prodCode = PR.prodCode 
+GROUP BY  
+        PR.prodCode,  
+        PR.description,  
+        PR.unit 
+ORDER BY 
+        "Total Quantity Sold" DESC;
