@@ -94,3 +94,11 @@ ON
         S.transNo = P.transNo 
 ORDER BY 
         C.custname ASC; 
+
+--SQL SCRIPT 5:  What is the current price of  each product?  Display product 
+--code, product description, unit, and its current price. Always assume that NOT 
+--ALL products HAVE unit price BUT you need to display it even if it has no unit 
+--price on it. DO NOT USE INNER JOIN. 
+--HINT:  You will use MAX(). This is a nested join. Your list should consist only of 
+--57 rows. 
+
