@@ -102,3 +102,18 @@ ORDER BY
 --HINT:  You will use MAX(). This is a nested join. Your list should consist only of 
 --57 rows. 
 
+SELECT  
+        PR.prodCode AS "Product Code", 
+        PR.description AS "Description", 
+        PR.unit AS "Unit", 
+        PH.unitPrice AS "Current Price" 
+FROM 
+        product PR 
+LEFT JOIN (SELECT PH.prodCode, PH.unitPrice 
+        FROM priceHist PH 
+        JOIN (SELECT prodCode, MAX(effDate) AS maxEffDate 
+        FROM priceHist 
+GROUP BY prodCode)  
+          maxPH ON PH.prodCode = maxPH.prodCode AND PH.effDate = maxPH.maxEffDate) 
+          PH ON PR.prodCode = PH.prodCode;
+
