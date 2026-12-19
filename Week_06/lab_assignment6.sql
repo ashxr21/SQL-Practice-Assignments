@@ -1,0 +1,5 @@
+--VIEW
+--IMPORTANT:  DO NOT USE CROSS-JOIN IN YOUR SOLUTIONS 
+--Example of Cross JOIN:  SELECT E.empNo, E.lastName, D.deptName 
+--FROM emp E, dept d 
+--WHERE E.workDept= D.deptNO 
