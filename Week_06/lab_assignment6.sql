@@ -21,3 +21,7 @@ SELECT * FROM Monthly_Hires_View
 ORDER BY  
       "Hire Year" ASC, 
       "Hire Month" ASC;
+
+--SQL SCRIPT 2: Formulate a view that counts that number of sales transactions a customer has entered.  
+--You must display the customer number, customer name, and the total number of sales transactions.  
+--Sort the list from highest to lowest count. 
