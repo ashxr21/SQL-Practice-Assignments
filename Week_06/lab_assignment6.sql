@@ -25,3 +25,16 @@ ORDER BY
 --SQL SCRIPT 2: Formulate a view that counts that number of sales transactions a customer has entered.  
 --You must display the customer number, customer name, and the total number of sales transactions.  
 --Sort the list from highest to lowest count. 
+
+CREATE VIEW Customer_Sales_View AS 
+SELECT
+      C.custno AS "Customer Number",
+      C.custname AS "Customer Name",
+      COUNT(S.transNo) AS "Total Number of Sales Transactions"
+FROM 
+      customer C 
+INNER JOIN 
+      sales S ON C.custno = S.custno
+GROUP BY
+      C.custno,
+      C.custname;
