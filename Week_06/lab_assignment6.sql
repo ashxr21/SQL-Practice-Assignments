@@ -38,3 +38,6 @@ INNER JOIN
 GROUP BY
       C.custno,
       C.custname;
+
+SELECT * FROM Customer_Sales_View 
+ORDER BY "Total Number of Sales Transactions" DESC;
