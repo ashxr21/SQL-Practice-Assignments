@@ -60,3 +60,5 @@ WHERE
 GROUP BY 
       J.jobCode, 
       J.jobDesc;
+
+SELECT * FROM Average_Job_Salary_View;
