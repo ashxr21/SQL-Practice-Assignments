@@ -41,3 +41,7 @@ GROUP BY
 
 SELECT * FROM Customer_Sales_View 
 ORDER BY "Total Number of Sales Transactions" DESC;
+
+--SQL SCRIPT 3: What is the average salary of  each job position?  Exclude manager, vice president, and 
+--president from the generated list.  Your view must display the job code, job description, and the average 
+--salary of each job.  
