@@ -45,3 +45,18 @@ ORDER BY "Total Number of Sales Transactions" DESC;
 --SQL SCRIPT 3: What is the average salary of  each job position?  Exclude manager, vice president, and 
 --president from the generated list.  Your view must display the job code, job description, and the average 
 --salary of each job.  
+
+CREATE VIEW Average_Job_Salary_View AS 
+SELECT  
+      J.jobCode AS "Job Code", 
+      J.jobDesc AS "Job Description", 
+      VARCHAR_FORMAT(AVG(JH.salary), '$999,999.99') AS "Job Salary"
+FROM
+      job J
+INNER JOIN   
+      jobHistory JH ON J.jobCode = JH.jobCode 
+WHERE 
+      j.jobDesc NOT IN ('Manager', 'Vice President', 'President') 
+GROUP BY 
+      J.jobCode, 
+      J.jobDesc;
