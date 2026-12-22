@@ -67,4 +67,20 @@ SELECT * FROM Average_Job_Salary_View;
 --from highest to lowest count which also displays the product code and product description.  Exclude 
 --products that have no price change. 
 
+CREATE VIEW Product_Price_Changes_View AS 
+SELECT 
+      P.prodCode AS "Product Code", 
+      P.description AS "Product Description", 
+      COUNT(PH.unitPrice) AS "Price Change Count" 
+FROM 
+      product P
+INNER JOIN
+      priceHist PH ON P.prodCode = PH.prodCode 
+GROUP BY
+      P.prodCode,
+      P.description
+HAVING
+      COUNT(PH.unitPrice) > 1;
+
+
 
