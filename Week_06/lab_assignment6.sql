@@ -62,3 +62,9 @@ GROUP BY
       J.jobDesc;
 
 SELECT * FROM Average_Job_Salary_View;
+
+--SQL SCRIPT 4: Design a view will determine products that have undergone price changes.  Sort the list 
+--from highest to lowest count which also displays the product code and product description.  Exclude 
+--products that have no price change. 
+
+
