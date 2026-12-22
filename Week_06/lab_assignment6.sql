@@ -82,5 +82,7 @@ GROUP BY
 HAVING
       COUNT(PH.unitPrice) > 1;
 
-
+SELECT * FROM Product_Price_Changes_View 
+ORDER BY  
+      "Price Change Count" DESC;
 
